@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>صيدليتي - النظام المتكامل لإدارة الصيدليات</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;700;800&family=Tajawal:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="bg-grid"></div>
+  <div class="glow-orb" style="top: -100px; left: -100px;"></div>
+  <div class="glow-orb" style="bottom: -200px; right: -100px;"></div>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <a href="#" class="logo">💊 <span>صيدليتي</span></a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#hero">الرئيسية</a></li>
+      <li><a href="#how-it-works">كيف يعمل؟</a></li>
+      <li><a href="#features">المميزات</a></li>
+      <li><a href="#tech-stack">التقنيات</a></li>
+      <li><a href="#faq">الأسئلة الشائعة</a></li>
+      <li><a href="#pricing">الأسعار</a></li>
+      <li><a href="#download">التحميل</a></li>
+      <li class="mobile-only"><a href="#pricing" class="btn btn-primary btn-mobile-nav" style="margin-top: 15px; width: 100%; box-sizing: border-box;">احصل عليه الآن</a></li>
+    </ul>
+    <a href="#pricing" class="btn btn-primary btn-desktop-nav">احصل عليه الآن</a>
+    
+    <div class="menu-toggle" id="mobile-menu">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <h1>سيستم إدارة الصيدلية الأسرع والأذكى في مصر! 🇪🇬</h1>
+      <p>برنامج "صيدليتي" هو الحل المتكامل والسهل لكل صيدلي حابب يدير مبيعاته، مشترياته، مخزونه، ورديات موظفيه وحساباته بدقة متناهية وبدون تعقيد. صُمم خصيصاً ليناسب طبيعة العمل اليومية السريعة في الصيدليات المصرية.</p>
+      
+      <div class="hero-actions">
+        <a href="#download" class="btn btn-primary">📥 تنزيل البرنامج مجاناً</a>
+        <a href="#features" class="btn btn-secondary">🔍 استكشف المميزات</a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-number">100%</span>
+          <span class="stat-label">أوفلاين (بدون إنترنت)</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">10k+</span>
+          <span class="stat-label">صنف طبي جاهز</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">0%</span>
+          <span class="stat-label">عمولة أو اشتراك شهري</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">24/7</span>
+          <span class="stat-label">دعم فني متواصل</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <img src="promo_banner.png" alt="Saydaliti Dashboard Mockup" class="dashboard-preview">
+    </div>
+  </section>
+
+  <!-- Steps Section (How It Works) -->
+  <section class="steps-section" id="how-it-works">
+    <h2 class="section-title">كيف تبدأ مع صيدليتي؟ (شرح مبسط) 💡</h2>
+    <p class="section-subtitle">صممنا البرنامج ليكون سهل التشغيل والبدء فوراً، دون تعقيد أو حاجة لخبرة تقنية سابقة.</p>
+    
+    <div class="steps-grid">
+      <div class="step-card-alt">
+        <div class="step-badge">١</div>
+        <h3>تنزيل وتثبيت سريع</h3>
+        <p>اضغط على زر التحميل لحفظ ملف التثبيت على جهازك، ثم شغله واتبع الخطوات البسيطة ليظهر اختصار البرنامج على سطح المكتب في ثوانٍ معدودة.</p>
+      </div>
+
+      <div class="step-card-alt">
+        <div class="step-badge">٢</div>
+        <h3>استيراد مخزن الأدوية</h3>
+        <p>إذا كان لديك ملف Excel يحتوي على مخزنك وأصنافك، يمكنك استيراده بالكامل بضغطة زر واحدة. لا حاجة لإدخال آلاف الأصناف يدوياً!</p>
+      </div>
+
+      <div class="step-card-alt">
+        <div class="step-badge">٣</div>
+        <h3>أدر مبيعاتك وراقب أرباحك</h3>
+        <p>افتح شاشة الكاشير (POS) للبيع السريع بالباركود أو الاسم، وتابع عهدة موظفيك وصافي أرباحك اليومية والشهرية بدقة متناهية.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Explorer Section -->
+  <section class="explorer-section" id="explorer">
+    <h2 class="section-title">مستكشف أقسام النظام التفاعلي 🔍</h2>
+    <p class="section-subtitle">اضغط على الأقسام بالأسفل لتجربة محاكاة سريعة لواجهات البرنامج واستكشاف ذكائه.</p>
+    
+    <div class="explorer-container">
+      <div class="explorer-tabs">
+        <button class="tab-btn active" data-target="tab-pos">
+          <span class="tab-btn-icon">🧾</span>
+          نقطة البيع والكاشير (POS)
+        </button>
+        <button class="tab-btn" data-target="tab-inventory">
+          <span class="tab-btn-icon">📦</span>
+          إدارة المخازن والصلاحيات
+        </button>
+        <button class="tab-btn" data-target="tab-assistant">
+          <span class="tab-btn-icon">🎙️</span>
+          المساعد الذكي المصري
+        </button>
+        <button class="tab-btn" data-target="tab-finance">
+          <span class="tab-btn-icon">📊</span>
+          الحسابات والأرباح
+        </button>
+      </div>
+      
+      <div class="explorer-content">
+        <!-- POS Tab -->
+        <div class="tab-pane active" id="tab-pos">
+          <div class="tab-pane-info">
+            <h3>🧾 نقطة البيع السريعة POS</h3>
+            <p>واجهة كاشير ذكية وسريعة تدعم قارئ الباركود والبحث الذكي باسم الدواء أو المادة الفعالة. تتيح لك التعامل مع المبيعات النقدية والشبكة والبيع الآجل للعملاء مع طباعة فواتير احترافية وحساب المتبقي تلقائياً.</p>
+          </div>
+          <div class="app-simulator">
+            <div class="sim-header">
+              <div class="sim-dots">
+                <span class="sim-dot red"></span>
+                <span class="sim-dot yellow"></span>
+                <span class="sim-dot green"></span>
+              </div>
+              <div class="sim-title">Saydaliti - Point of Sale</div>
+            </div>
+            <div class="sim-body">
+              <div class="sim-pos-grid">
+                <div class="sim-pos-main">
+                  <div class="sim-row"><span>بانادول إكسترا (علبة)</span> <span>١ × ٤٥٫٠٠ ج.م</span></div>
+                  <div class="sim-row"><span>أوجمانتين ١ جم (قرص)</span> <span>٢ × ٢٨٫٥٠ ج.م</span></div>
+                  <div class="sim-row"><span>كونجستال (علبة)</span> <span>١ × ٣١٫٠٠ ج.م</span></div>
+                </div>
+                <div class="sim-pos-sidebar">
+                  <div>
+                    <div class="sim-row"><span>الفرعي</span> <span>١٣٣٫٠٠ ج.م</span></div>
+                    <div class="sim-row"><span>الخصم</span> <span>٣٫٠٠ ج.م</span></div>
+                    <div class="sim-row total"><span>الإجمالي</span> <span>١٣٠٫٠٠ ج.م</span></div>
+                  </div>
+                  <div class="sim-btn-small">حفظ وطباعة 🖨️</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Inventory Tab -->
+        <div class="tab-pane" id="tab-inventory">
+          <div class="tab-pane-info">
+            <h3>📦 إدارة المخزن وصلاحيات الأدوية</h3>
+            <p>شاشة مخازن متكاملة تتيح لك استيراد الأدوية من ملفات إكسل وتصنيفها. يتم تنبيهك بشكل تلقائي عند قرب نفاد كمية أي دواء أو اقتراب تاريخ انتهاء صلاحيته بـ 90 يوماً لتجنب الرواكد والخسائر المادية.</p>
+          </div>
+          <div class="app-simulator">
+            <div class="sim-header">
+              <div class="sim-dots">
+                <span class="sim-dot red"></span>
+                <span class="sim-dot yellow"></span>
+                <span class="sim-dot green"></span>
+              </div>
+              <div class="sim-title">Saydaliti - Inventory Management</div>
+            </div>
+            <div class="sim-body">
+              <table class="sim-inv-table">
+                <thead>
+                  <tr>
+                    <th>اسم الدواء</th>
+                    <th>الكمية</th>
+                    <th>تاريخ الصلاحية</th>
+                    <th>الحالة</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>بانادول إكسترا</td>
+                    <td>١٢٠ علبة</td>
+                    <td>١٢ / ٢٠٢٨</td>
+                    <td><span class="status-badge success">آمن ✅</span></td>
+                  </tr>
+                  <tr>
+                    <td>بروفين ٤٠٠</td>
+                    <td>٥ علب</td>
+                    <td>١٠ / ٢٠٢٦</td>
+                    <td><span class="status-badge warning">كمية حرجة ⚠️</span></td>
+                  </tr>
+                  <tr>
+                    <td>سولبادين فوار</td>
+                    <td>٤٢ علبة</td>
+                    <td>٠٨ / ٢٠٢٦</td>
+                    <td><span class="status-badge danger">صلاحية قريبة ⏳</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Voice Assistant Tab -->
+        <div class="tab-pane" id="tab-assistant">
+          <div class="tab-pane-info">
+            <h3>🎙️ المساعد الصوتي والذكي المصري</h3>
+            <p>تحدث مع برنامجك كأنك تتحدث مع مساعد حقيقي! اطرح أسئلتك باللهجة المصرية العامية مثل "بعنا بكام النهاردة؟" أو "قولي النواقص إيه؟"، وسيقوم المساعد بقراءة تقرير سريع لك بالصوت والكتابة مباشرة وبسرعة فائقة.</p>
+          </div>
+          <div class="app-simulator">
+            <div class="sim-header">
+              <div class="sim-dots">
+                <span class="sim-dot red"></span>
+                <span class="sim-dot yellow"></span>
+                <span class="sim-dot green"></span>
+              </div>
+              <div class="sim-title">Saydaliti - Egyptian Voice Assistant</div>
+            </div>
+            <div class="sim-body">
+              <div class="sim-assistant">
+                <div class="sim-bubble user">🎙️ "يا صيدليتي، إيه الأخبار النهاردة؟ بعنا بكام والدرج فيه كام؟"</div>
+                <div class="sim-bubble bot">🤖 "أهلاً يا دكتور! مبيعاتنا النهاردة وصلت لـ ٤,٨٥٠ ج.م من خلال ٤٢ فاتورة. والدرج فيه حالياً ٤,١٥٠ ج.م كاش و ٧٠٠ ج.م شبكة."</div>
+              </div>
+              <div class="sim-voice-wave">
+                <span class="sim-voice-bar"></span>
+                <span class="sim-voice-bar"></span>
+                <span class="sim-voice-bar"></span>
+                <span class="sim-voice-bar"></span>
+                <span class="sim-voice-bar"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Finance Tab -->
+        <div class="tab-pane" id="tab-finance">
+          <div class="tab-pane-info">
+            <h3>📊 الحسابات، الأرباح ومصاريف التشغيل</h3>
+            <p>تتبع دقيق جداً لكل مليم يدخل أو يخرج من الصيدلية. شاشة الحسابات تقوم بحساب صافي الأرباح تلقائياً بعد خصم تكلفة البضاعة المباعة ومصاريف التشغيل اليومية أو الشهرية (إيجار، كهرباء، رواتب، مصاريف نثرية).</p>
+          </div>
+          <div class="app-simulator">
+            <div class="sim-header">
+              <div class="sim-dots">
+                <span class="sim-dot red"></span>
+                <span class="sim-dot yellow"></span>
+                <span class="sim-dot green"></span>
+              </div>
+              <div class="sim-title">Saydaliti - Finance & Analytics</div>
+            </div>
+            <div class="sim-body">
+              <div class="sim-row"><span>إجمالي المبيعات (هذا الشهر)</span> <span style="color: var(--success); font-weight: bold;">+١٤٥,٠٠٠ ج.م</span></div>
+              <div class="sim-row"><span>تكلفة البضاعة المباعة</span> <span style="color: var(--danger);">-١٠٢,٥٠٠ ج.م</span></div>
+              <div class="sim-row"><span>إجمالي مصاريف التشغيل (إيجار ورواتب...)</span> <span style="color: var(--danger);">-١٢,٥٠٠ ج.م</span></div>
+              <div class="sim-row total"><span>صافي الربح الفعلي</span> <span style="color: var(--primary);">+٣٠,٠٠٠ ج.م</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Features Section -->
+  <section class="features" id="features">
+    <h2 class="section-title">ليه صيدليتي هو الاختيار الأفضل؟ 🌟</h2>
+    <p class="section-subtitle">جمعنالك كل الأدوات اللي محتاجها في صيدليتك في شاشة واحدة سريعة ومحمية بالكامل لتسهيل عملك اليومي.</p>
+    
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon">🕒</div>
+        <h3>إدارة الورديات ومطابقة العهدة</h3>
+        <p>متابعة دقيقة لكل وردية عمل يومية ومطابقة النقدية في الدرج (الكاش والشبكة) لمنع أي عجز مالي مع إغلاق آمن وموثق.</p>
+        <ul class="feature-bullets">
+          <li>فتح وإغلاق ورديات الموظفين بضغطة زر</li>
+          <li>تسجيل عهدة الكاش والشبكة والمدفوعات</li>
+          <li>كشف فوري بأي عجز أو زيادة في درج الكاشير</li>
+        </ul>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon">📦</div>
+        <h3>مخزون ذكي واستيراد إكسل</h3>
+        <p>استورد كامل مخزن أدويتك بضغطة زرار واحدة من ملف Excel. البرنامج يدعم تتبع تواريخ الصلاحية والحد الأدنى للكميات.</p>
+        <ul class="feature-bullets">
+          <li>تنبيهات ملونة قبل انتهاء الصلاحية بـ 90 يوم</li>
+          <li>نظام جرد بالدفعات (Batches) لمطابقة الكميات</li>
+          <li>تنبيه فوري بالنواقص عند قرب نفاد الصنف</li>
+        </ul>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon">💰</div>
+        <h3>الحسابات وصافي الأرباح</h3>
+        <p>ملخص فوري ودقيق لحركة الصندوق، الأرباح، الخسائر، ومصاريف التشغيل (إيجار، كهرباء، رواتب) لمعرفة صافي أرباحك بالمليم.</p>
+        <ul class="feature-bullets">
+          <li>حساب تلقائي لصافي الربح بعد خصم التكاليف</li>
+          <li>تسجيل وتبويب المصاريف التشغيلية والنثرية</li>
+          <li>تقارير دورية بالأرباح الصافية والخسائر</li>
+        </ul>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon">🎙️</div>
+        <h3>المساعد الذكي المصري</h3>
+        <p>تحدث مع برنامجك بالصوت أو الكتابة باللهجة المصرية العامية، وسيقوم المساعد بقراءة تقرير سريع لك بالصوت أو الكتابة فوراً.</p>
+        <ul class="feature-bullets">
+          <li>سؤال المساعد: "بعنا بكام النهاردة والدرج فيه كام؟"</li>
+          <li>سؤال المساعد: "إيه الأدوية الناقصة في المخزن؟"</li>
+          <li>إجابة صوتية فورية باللهجة المصرية العامية</li>
+        </ul>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon">👥</div>
+        <h3>حسابات العملاء والبيع الآجل</h3>
+        <p>تتبع ديون العملاء ومدفوعاتهم بسهولة. يتيح لك البيع بالآجل مع تسجيل كشف حساب تفصيلي لكل عميل لضمان مستحقاتك.</p>
+        <ul class="feature-bullets">
+          <li>تنبيه بحد الدين الأقصى المسموح به لكل عميل</li>
+          <li>كشف حساب تفصيلي يوضح المسحوبات والدفعات</li>
+          <li>تسجيل وتتبع الأقساط وسندات الدفع</li>
+        </ul>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon">🏢</div>
+        <h3>الموردين وفواتير الشراء</h3>
+        <p>سجل فواتير الشراء والطلبيات الواردة من شركات الأدوية والموزعين، وتابع المديونيات المستحقة للموردين وجدول الدفعات بدقة.</p>
+        <ul class="feature-bullets">
+          <li>إدخال سريع للمشتريات وتحديث فوري للمخزون</li>
+          <li>تتبع مديونيات شركات الأدوية وحساباتها</li>
+          <li>تنبيهات بمواعيد شيكات سداد فواتير المشتريات</li>
+        </ul>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon">📈</div>
+        <h3>التقارير التفصيلية الذكية</h3>
+        <p>احصل على تقارير مبيعات وأرباح تفصيلية (يومية وشهرية وسنوية) مع إحصائيات للأصناف الأكثر مبيعاً ورواكد المخزون.</p>
+        <ul class="feature-bullets">
+          <li>تقارير فورية لحجم المبيعات ورأس مال المخزن</li>
+          <li>تتبع ورصد الأصناف الراكدة لسرعة تصريفها</li>
+          <li>تصدير سهل لجميع التقارير بصيغة Excel أو PDF</li>
+        </ul>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon">🔒</div>
+        <h3>أمان البيانات والنسخ الاحتياطي</h3>
+        <p>برنامج أوفلاين بالكامل يحمي بيانات صيدليتك من الاختراق، مع ميزة النسخ الاحتياطي التلقائي وقدرة تصدير قواعد البيانات.</p>
+        <ul class="feature-bullets">
+          <li>تخزين محلي آمن 100% دون أي خطر سحابي</li>
+          <li>نسخ احتياطي تلقائي مجدول في مسار مخصص</li>
+          <li>سهولة استيراد واسترجاع قاعدة البيانات في أي وقت</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tech Stack Section -->
+  <section class="tech-section" id="tech-stack">
+    <h2 class="section-title">التقنيات الحديثة والبنية التحتية للنظام 💻</h2>
+    <p class="section-subtitle">تم بناء برنامج صيدليتي بأحدث تقنيات تطوير البرمجيات لضمان أقصى سرعة، أمان تام، واستقرار لا ينقطع.</p>
+    
+    <div class="tech-container">
+      <div class="tech-visual">
+        <img src="tech_security.png" alt="Saydaliti Tech Security" class="tech-preview">
+      </div>
+      <div class="tech-info">
+        <div class="tech-item">
+          <div class="tech-item-icon">⚡</div>
+          <div class="tech-item-text">
+            <h3>إطار عمل Electron.js & Chromium Engine</h3>
+            <p>يتميز البرنامج بكونه مبنياً على نفس التكنولوجيا المستخدمة في برامج عالمية مثل VS Code و Discord. يضمن ذلك تشغيلاً سريعاً وخفيفاً جداً على جميع أجهزة ويندوز دون استهلاك لموارد المعالج أو الذاكرة.</p>
+          </div>
+        </div>
+        
+        <div class="tech-item">
+          <div class="tech-item-icon">🔒</div>
+          <div class="tech-item-text">
+            <h3>قاعدة بيانات محلية مؤمنة 100% (Offline-First)</h3>
+            <p>يعمل البرنامج بالكامل أوفلاين (دون الحاجة لإنترنت). يتم تشفير وتخزين كافة فواتيرك وبيانات عملائك ومخزنك محلياً على جهازك، مما يحميك تماماً من مخاطر الاختراق السحابي أو توقف العمل بسبب انقطاع الخدمة.</p>
+          </div>
+        </div>
+
+        <div class="tech-item">
+          <div class="tech-item-icon">📊</div>
+          <div class="tech-item-text">
+            <h3>محرك التقارير والرسوم البيانية Chart.js</h3>
+            <p>رسوم بيانية تفاعلية متطورة تحلل لك مبيعاتك اليومية والشهرية، وتقارن الأرباح بمصاريف التشغيل لمساعدتك في اتخاذ قرارات الشراء والتسعير بذكاء.</p>
+          </div>
+        </div>
+
+        <div class="tech-item">
+          <div class="tech-item-icon">📂</div>
+          <div class="tech-item-text">
+            <h3>استيراد وتصدير ذكي بـ SheetJS</h3>
+            <p>دمج كامل مع برنامج Microsoft Excel يتيح لك استيراد آلاف الأصناف للمخزن بضغطة زر وتصدير تقارير المبيعات والمخازن مباشرة بصيغة xlsx.</p>
+          </div>
+        </div>
+
+        <div class="tech-item">
+          <div class="tech-item-icon">📷</div>
+          <div class="tech-item-text">
+            <h3>قارئ باركود رقمي بكاميرا الويب</h3>
+            <p>باستخدام مكتبة html5-qrcode، يمكنك قراءة باركود الأدوية والمنتجات مباشرة عن طريق كاميرا اللابتوب أو كاميرا ويب عادية بدون الحاجة لشراء جهاز قارئ باركود خارجي.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Pricing Section -->
+  <section class="pricing" id="pricing">
+    <h2 class="section-title">عرض خاص ولفترة محدودة جداً! 🔥</h2>
+    <p class="section-subtitle">احصل على ترخيص البرنامج مدى الحياة بدون اشتراكات شهرية أو سنوية مع دعم فني متواصل.</p>
+    
+    <div class="pricing-card">
+      <div class="pricing-badge">عرض الـ 60%</div>
+      <h3>النسخة الاحترافية الكاملة</h3>
+      <p style="margin-top: 10px; color: var(--text-secondary); font-size: 14px;">ترخيص مدى الحياة لجهاز واحد</p>
+      
+      <div class="price-container">
+        <span class="original-price">7,000 ج.م</span>
+        <span class="current-price">2,800 <span class="currency">ج.م</span></span>
+        <span class="discount-tag">وفرت 4,200 ج.م (خصم 60% لفترة محدودة)</span>
+      </div>
+
+      <ul class="pricing-features">
+        <li>تشغيل نقاط البيع (POS) اللانهائية وفواتير البيع والشراء</li>
+        <li>استيراد الأدوية والبيانات بملفات إكسل مع التواريخ</li>
+        <li>إدارة الورديات والعهد ومطابقة الخزنة</li>
+        <li>تفعيل المساعد الذكي المصري بالكامل</li>
+        <li>دعم فني وتحديثات مجانية مدى الحياة</li>
+      </ul>
+
+      <a href="https://wa.me/201092374722?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AA%D9%81%D8%B9%D9%8A%D9%84%20%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9%20%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84%D8%A9%20%D9%85%D9%86%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%AA%D9%8A" target="_blank" class="btn btn-primary" style="width: 100%; font-size: 16px; display: inline-block; text-align: center; text-decoration: none; box-sizing: border-box;">طلب التفعيل عبر واتساب الآن 📱</a>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="faq-section" id="faq">
+    <h2 class="section-title">الأسئلة الشائعة ❓</h2>
+    <p class="section-subtitle">إجابات وافية على كافة التساؤلات والاهتمامات المتعلقة ببرنامج صيدليتي.</p>
+    
+    <div class="faq-container">
+      <div class="faq-item">
+        <div class="faq-question">
+          <span>هل يحتاج برنامج صيدليتي لإنترنت لكي يعمل؟</span>
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <div class="faq-answer-content">
+            لا، برنامج صيدليتي مصمم ليعمل بالكامل أوفلاين (بدون اتصال بالإنترنت). يتم حفظ وتخزين جميع البيانات والمبيعات والمخزن محلياً على جهاز الكمبيوتر الخاص بك، مما يوفر سرعة استجابة مذهلة وأماناً وخصوصية تامة لبيانات صيدليتك.
+          </div>
+        </div>
+      </div>
+      
+      <div class="faq-item">
+        <div class="faq-question">
+          <span>كيف يتم تفعيل الترخيص مدى الحياة؟</span>
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <div class="faq-answer-content">
+            بعد تحميل البرنامج وتثبيته على جهاز الكمبيوتر، افتح البرنامج وستجد معرّف الجهاز الخاص بك (Hardware ID). قم بنسخه وإرساله لنا عبر الواتساب، وسنقوم بتوليد كود الترخيص وتفعيله لجهازك مدى الحياة بدون أي اشتراكات متكررة.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          <span>هل يمكنني تشغيل البرنامج على أكثر من جهاز؟</span>
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <div class="faq-answer-content">
+            نعم، الترخيص الفردي يتم ربطه بجهاز كمبيوتر واحد مدى الحياة. إذا كنت بحاجة لتشغيله على أجهزة إضافية في الصيدلية (كجهاز كاشير فرعي أو جهاز للمخزن)، نوفر خصومات ممتازة لشراء تراخيص إضافية لربطها ببعضها محلياً.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          <span>هل يتوفر تطبيق للأندرويد والأجهزة اللوحية (التابلت)؟</span>
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <div class="faq-answer-content">
+            نعم، بكل تأكيد! يتوفر تطبيق صيدليتي للأندرويد والأجهزة اللوحية (التابلت) للتحميل المباشر. يتيح لك التطبيق متابعة المخزون، وجرد الأدوية، والبيع السريع باستخدام كاميرا الموبايل أو التابلت كقارئ باركود، مع إمكانية مزامنة البيانات بشكل كامل للعمل أوفلاين بحرية تامة داخل الصيدلية.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          <span>كيف أستورد مخزني القديم من ملف Excel؟</span>
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <div class="faq-answer-content">
+            يحتوي صيدليتي على أداة استيراد ذكية، يمكنك الدخول على قسم المخازن واختيار "استيراد من إكسل"، وتحميل ملف الأدوية الخاص بك لترتيب الأعمدة (الاسم، الباركود، الكمية، الصلاحية، سعر البيع والشراء)، وسيتم إدراجها للمخزن خلال ثوانٍ.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          <span>هل الدعم الفني متوفر بعد الشراء؟</span>
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <div class="faq-answer-content">
+            بالتأكيد! نوفر دعماً فنياً متكاملاً لحل أي استفسارات أو مشاكل قد تواجهك، بالإضافة لتحديثات مستمرة ومجانية للبرنامج لتحسين الأداء وإضافة مميزات جديدة تلائم متطلبات السوق المصري.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Download Section -->
+  <section class="download" id="download">
+    <div class="download-box" style="max-width: 1000px;">
+      <h2 class="section-title" style="margin-bottom: 20px;">جاهز تبدأ؟ نزّل البرنامج فوراً! 🚀</h2>
+      <p style="color: var(--text-secondary); max-width: 700px; margin: 0 auto 40px;">البرنامج متوفر بنسختين متكاملتين لتسهيل إدارتك لصيدليتك، سواء من خلال أجهزة الكمبيوتر المكتبية أو من خلال الهواتف والأجهزة اللوحية (التابلت).</p>
+      
+      <div class="download-grid">
+        <!-- Windows PC Card -->
+        <div class="download-option-card">
+          <div class="card-icon">💻</div>
+          <h3>نسخة الكمبيوتر (Windows)</h3>
+          <p class="card-desc">النسخة الأساسية المتكاملة لإدارة الصيدلية بالكامل أوفلاين 100%. تدعم جميع طابعات الفواتير وقوارئ الباركود والتقارير الحسابية المفصلة.</p>
+          
+          <a href="https://www.mediafire.com/file/dxmdfjpor8884fa/صيدليتي+Setup+1.0.0.rar/file" target="_blank" class="btn btn-primary btn-card-download" style="width: 100%; box-sizing: border-box; text-align: center; display: inline-block;">
+            📥 تحميل نسخة الويندوز (RAR)
+          </a>
+          
+          <div class="card-steps">
+            <h4>🛠️ خطوات التشغيل والتثبيت:</h4>
+            <ul>
+              <li><span>١</span> قم بتحميل ملف الـ RAR وفك الضغط عنه باستخدام برنامج WinRAR على جهازك.</li>
+              <li><span>٢</span> افتح المجلد وشغّل ملف التثبيت المسمى <strong>صيدليتي Setup 1.0.0.exe</strong>.</li>
+              <li><span>٣</span> اتبع خطوات معالج التثبيت السريعة، ثم افتح البرنامج وانسخ معرّف الجهاز (Hardware ID) وارسله لنا لتفعيله مدى الحياة.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Android & Tablet Card -->
+        <div class="download-option-card">
+          <div class="card-icon">📱</div>
+          <h3>نسخة الأندرويد والتابلت (Android)</h3>
+          <p class="card-desc">النسخة المحمولة الممتازة لتسهيل جرد الأدوية وحرية الحركة في الصيدلية، وتتيح لك استخدام كاميرا الهاتف أو التابلت كقارئ باركود سريع للبيع الكاشير.</p>
+          
+          <a href="https://www.mediafire.com/file/13yniofrnsndz9z/pharmacy.apk/file" target="_blank" class="btn btn-secondary btn-card-download" style="width: 100%; box-sizing: border-box; text-align: center; display: inline-block; border-color: var(--primary); color: var(--primary);">
+            📥 تحميل تطبيق الأندرويد (APK)
+          </a>
+          
+          <div class="card-steps">
+            <h4>🛠️ خطوات التشغيل والتثبيت:</h4>
+            <ul>
+              <li><span>١</span> قم بتحميل ملف الـ APK المباشر على الهاتف أو جهاز التابلت الخاص بك.</li>
+              <li><span>٢</span> إذا ظهرت رسالة حماية من نظام أندرويد، اذهب إلى إعدادات الحماية وقم بتفعيل خيار <strong>"السماح بتثبيت تطبيقات من مصادر غير معروفة"</strong>.</li>
+              <li><span>٣</span> افتح ملف الـ APK واضغط على تثبيت (Install)، ثم افتح التطبيق وابدأ العمل وإدارة صيدليتك بحرية.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>جميع الحقوق محفوظة © 2026 لبرنامج صيدليتي لإدارة الصيدليات الذكية.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
